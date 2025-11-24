@@ -56,3 +56,25 @@ body {
 #cart-fab:hover {
     animation: none;
 }
+
+/* Animasi Fade In untuk Ulasan */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Lightbox Animation overrides */
+#lightbox {
+    backdrop-filter: blur(5px);
+}
+
+/* Tombol Filter Halus */
+.review-filter {
+    transition: all 0.2s ease;
+}
+
+/* Sticky Offset untuk Gallery */
+/* Agar gambar tidak menabrak header saat discroll */
+.sticky {
+    z-index: 10;
+}
