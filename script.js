@@ -228,4 +228,51 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     renderFlashItem();
     setInterval(renderFlashItem, 3000);
+
+    // --- 7. LOGIKA HALAMAN PRODUK (Hanya jalan jika ada elemen terkait) ---
+if(document.getElementById('main-image')) {
+    
+    // Logic Ganti Gambar
+    window.changeImage = function(src) {
+        document.getElementById('main-image').src = src;
+        const thumbs = document.querySelectorAll('.thumbnail');
+        thumbs.forEach(thumb => {
+            if(thumb.querySelector('img')) { // Cek hanya jika thumbnail image
+                thumb.classList.remove('border-primary', 'border-2');
+                thumb.classList.add('border-gray-200', 'border');
+                if(thumb.querySelector('img').src === src) {
+                   thumb.classList.remove('border-gray-200', 'border');
+                   thumb.classList.add('border-primary', 'border-2');
+                }
+            }
+        });
+    };
+
+    // Logic Quantity
+    window.updateQty = function(change) {
+        const input = document.getElementById('qty-input');
+        if(!input) return;
+        let val = parseInt(input.value);
+        val += change;
+        if(val < 1) val = 1;
+        input.value = val;
+    };
+
+    // Logic Varian Selection
+    const variantBtns = document.querySelectorAll('.variant-btn');
+    if(variantBtns.length > 0) {
+        variantBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                variantBtns.forEach(b => {
+                    b.classList.remove('border-primary', 'bg-green-50', 'text-primary', 'border-2');
+                    b.classList.add('border-gray-200', 'text-gray-600', 'border');
+                });
+                this.classList.remove('border-gray-200', 'text-gray-600', 'border');
+                this.classList.add('border-primary', 'bg-green-50', 'text-primary', 'border-2');
+                const label = document.getElementById('selected-color');
+                if(label) label.innerText = this.innerText;
+            });
+        });
+    }
+}
 });
