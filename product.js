@@ -1,29 +1,29 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-    // --- 1. STICKY HEADER & SCROLL SPY LOGIC ---
+    // --- 1. STICKY HEADER & SCROLL SPY ---
     const header = document.getElementById('sticky-product-header');
     const sections = document.querySelectorAll('section');
     const navLinks = document.querySelectorAll('.nav-link');
     
-    // Threshold disesuaikan dengan tinggi navbar utama + sedikit buffer
+    // Muncul setelah scroll 100px (melewati header utama)
     const scrollThreshold = 100; 
 
     window.addEventListener('scroll', () => {
         let current = '';
         const scrollY = window.scrollY;
 
-        // Toggle Header Visibility
+        // Slide Down Effect
         if (scrollY > scrollThreshold) {
-            header.classList.remove('-translate-y-[150%]'); // Slide Down
+            header.classList.remove('-translate-y-[150%]'); 
         } else {
-            header.classList.add('-translate-y-[150%]'); // Slide Up
+            header.classList.add('-translate-y-[150%]'); 
         }
 
-        // Scroll Spy (Active Tab)
+        // Scroll Spy
         sections.forEach(section => {
             const sectionTop = section.offsetTop;
-            // Adjustment -180px untuk kompensasi tinggi 2 Header Sticky
-            if (scrollY >= (sectionTop - 180)) {
+            // Adjustment agar aktif sebelum benar-benar sampai di atas
+            if (scrollY >= (sectionTop - 200)) {
                 current = section.getAttribute('id');
             }
         });
@@ -111,7 +111,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const etalaseContainer = document.getElementById('etalase-container');
     const recContainer = document.getElementById('rekomendasi-grid');
     
-    // Dummy Data Helpers
     const createProductCard = (i, isGrid) => `
         <div class="${isGrid ? 'border border-gray-200 rounded-lg p-2 hover:shadow-lg transition cursor-pointer bg-white group' : 'min-w-[150px] border border-gray-200 rounded-lg p-2 hover:shadow-md transition cursor-pointer bg-white'}">
             <div class="relative mb-2 rounded overflow-hidden">
@@ -127,7 +126,6 @@ document.addEventListener('DOMContentLoaded', () => {
     for(let i=1; i<=8; i++) etalaseContainer.innerHTML += createProductCard(i, false);
     for(let i=1; i<=10; i++) recContainer.innerHTML += createProductCard(i, true);
 
-    // Scroll Logic Buttons
     document.getElementById('scroll-left-etalase').onclick = () => etalaseContainer.scrollBy({left: -300, behavior: 'smooth'});
     document.getElementById('scroll-right-etalase').onclick = () => etalaseContainer.scrollBy({left: 300, behavior: 'smooth'});
 
@@ -143,6 +141,22 @@ document.addEventListener('DOMContentLoaded', () => {
         if(val < 1) val = 1;
         qtyInput.value = val;
         subtotalDisplay.innerText = 'Rp' + (val * basePrice).toLocaleString('id-ID');
+    };
+    
+    // Logic Pilih Varian
+    window.selectVariant = (btn, name, price) => {
+        // Reset styles
+        document.querySelectorAll('.variant-btn').forEach(b => {
+            b.classList.remove('border-primary', 'bg-green-50', 'active');
+            b.classList.add('border-gray-200');
+        });
+        // Set active
+        btn.classList.remove('border-gray-200');
+        btn.classList.add('border-primary', 'bg-green-50', 'active');
+        
+        // Update texts
+        document.getElementById('variant-text').innerText = name;
+        document.getElementById('selected-variant-label').innerText = name;
     };
 
     // Lightbox
