@@ -22,80 +22,20 @@
 
     <!-- 1. NAVBAR UTAMA (Fixed Z-50) -->
     <!-- Saya beri tinggi pasti h-[60px] untuk desktop agar perhitungan sticky pas -->
-    <header class="bg-white border-b border-gray-100 fixed w-full top-0 z-50 shadow-sm h-[60px] flex items-center" id="main-navbar">
-        <div class="container mx-auto px-6 flex items-center gap-8">
-            <a href="index.html" class="text-2xl font-extrabold text-primary tracking-tighter flex items-center gap-1">
-                <i class="fas fa-shopping-bag"></i> SHOP
-            </a>
-            
-            <div class="flex-1 relative">
-                <div class="relative group">
-                    <input type="text" placeholder="Cari barang..." class="w-full border border-gray-200 rounded-lg py-2 px-4 pl-10 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all text-sm">
-                    <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400"></i>
-                </div>
-            </div>
 
-            <div class="flex items-center gap-4">
-                <a href="#" class="text-gray-500 hover:text-primary text-xl relative"><i class="fas fa-shopping-cart"></i></a>
-                <div class="h-6 w-px bg-gray-200 mx-2"></div>
-                <button class="border border-primary text-primary px-4 py-1.5 rounded-md font-bold text-sm hover:bg-green-50">Masuk</button>
-                <button class="bg-primary text-white px-4 py-1.5 rounded-md font-bold text-sm hover:bg-green-600">Daftar</button>
-            </div>
-        </div>
-    </header>
+    <div id="navbar-placeholder"></div>
+    <div class="h-[50px] md:h-[80px]"></div>
+
 
     <!-- 2. STICKY PRODUCT HEADER (Fixed Z-40, Top-60px) -->
     <!-- Header ini akan 'slide down' tepat di bawah navbar utama -->
-    <div id="sticky-product-header" class="fixed top-[60px] left-0 w-full bg-white shadow-md z-40 transform -translate-y-[150%] transition-transform duration-300 border-b border-gray-200 hidden md:block">
-        <div class="container mx-auto px-6 h-14 flex items-center justify-between">
-            <!-- Kiri: Nama Produk -->
-            <div class="w-1/4 truncate font-bold text-gray-800 text-sm pr-4 cursor-pointer hover:text-primary transition" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-                ISKU Tool Kit Set 82pcs Kunci Shock...
-            </div>
-
-            <!-- Tengah: Tab Navigasi -->
-            <div class="flex-1 flex justify-center gap-8 text-sm font-bold text-gray-500 h-full">
-                <a href="#section-detail" class="nav-link h-full flex items-center border-b-2 border-transparent hover:text-primary transition px-2">Detail</a>
-                <a href="#section-ulasan" class="nav-link h-full flex items-center border-b-2 border-transparent hover:text-primary transition px-2">Ulasan</a>
-                <a href="#section-etalase" class="nav-link h-full flex items-center border-b-2 border-transparent hover:text-primary transition px-2">Etalase</a>
-                <a href="#section-rekomendasi" class="nav-link h-full flex items-center border-b-2 border-transparent hover:text-primary transition px-2">Rekomendasi</a>
-            </div>
-
-            <!-- Kanan: Lokasi Dropdown -->
-            <div class="w-1/3 flex justify-end">
-                <div class="flex items-center gap-2 cursor-pointer hover:bg-gray-50 p-1.5 rounded-lg transition group relative">
-                    <i class="fas fa-map-marker-alt text-primary"></i>
-                    <div class="text-xs text-right leading-tight">
-                        <div class="text-gray-500">Dikirim ke</div>
-                        <div class="font-bold text-gray-800 truncate max-w-[120px]">Rumah Aminudzin <i class="fas fa-chevron-down text-[10px] ml-1"></i></div>
-                    </div>
-                    <!-- Dropdown Content -->
-                    <div class="absolute top-full right-0 mt-2 w-72 bg-white shadow-xl rounded-lg border border-gray-100 p-4 hidden group-hover:block animate-[fadeIn_0.2s]">
-                        <div class="font-bold text-sm mb-3">Pilih Alamat Pengiriman</div>
-                        <div class="p-3 bg-green-50 border border-primary/30 rounded-lg text-xs mb-2 cursor-pointer relative">
-                            <i class="fas fa-check-circle text-primary absolute top-3 right-3"></i>
-                            <span class="font-bold text-gray-700 block mb-1">Rumah Aminudzin</span>
-                            <span class="text-gray-500">Jl. Mawar No. 12, Jakarta Selatan, DKI Jakarta 12430</span>
-                        </div>
-                        <div class="p-3 hover:bg-gray-50 border border-gray-200 rounded-lg text-xs cursor-pointer">
-                            <span class="font-bold text-gray-700 block mb-1">Kantor</span>
-                            <span class="text-gray-500">Gedung Cyber Lt. 2, Jakarta Pusat</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <div id="product-header-placeholder"></div>
 
     <!-- Spacer untuk Navbar Utama -->
     <div class="h-[80px]"></div>
 
     <!-- Breadcrumb -->
-    <div class="container mx-auto px-6 py-4 text-xs text-primary">
-        <a href="index.html">Beranda</a> <span class="text-gray-400 mx-1">></span>
-        <a href="#">Pertukangan</a> <span class="text-gray-400 mx-1">></span>
-        <span class="text-gray-800 font-medium">ISKU Tool Kit Set 82pcs</span>
-    </div>
+    <div id="breadcrumbs-placeholder"></div>
 
     <!-- MAIN CONTAINER -->
     <div class="container mx-auto px-6 pb-20">
@@ -104,247 +44,34 @@
             <!-- === KONTEN KIRI (73%) === -->
             <div class="w-full lg:w-[73%] flex flex-col gap-10">
                 
-                <!-- 1. DETAIL PRODUK -->
-                <section id="section-detail" class="scroll-mt-36">
-                    <div class="flex flex-col md:flex-row gap-6">
-                        <!-- Galeri -->
-                        <div class="w-full lg:w-[40%] flex-shrink-0" data-aos="fade-right">
-                <div class="sticky top-[130px]">
-                    <div class="rounded-lg overflow-hidden border border-gray-100 mb-3 relative group">
-                        <img id="main-image" src="https://images.tokopedia.net/img/cache/900/VqbcmM/2022/9/22/e7e8c156-324c-4734-9e32-0453c513e9a0.jpg" class="w-full aspect-square object-contain cursor-zoom-in hover:scale-105 transition-transform duration-500" alt="Produk">
-                        <div class="absolute top-0 left-0 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-br-lg">Grosir</div>
-                    </div>
-                    <div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
-                        <button onclick="changeImage(this)" class="thumb-btn active border-2 border-primary rounded-lg w-16 h-16 flex-shrink-0 overflow-hidden cursor-pointer">
-                            <img src="https://images.tokopedia.net/img/cache/900/VqbcmM/2022/9/22/e7e8c156-324c-4734-9e32-0453c513e9a0.jpg" class="w-full h-full object-cover">
-                        </button>
-                        <button onclick="changeImage(this)" class="thumb-btn border border-gray-200 rounded-lg w-16 h-16 flex-shrink-0 overflow-hidden cursor-pointer hover:border-primary">
-                            <img src="https://images.tokopedia.net/img/cache/900/VqbcmM/2023/1/6/6c07a012-6a6c-48c0-8b1b-9e451152a657.jpg" class="w-full h-full object-cover">
-                        </button>
-                        <button onclick="changeImage(this)" class="thumb-btn border border-gray-200 rounded-lg w-16 h-16 flex-shrink-0 overflow-hidden cursor-pointer hover:border-primary">
-                            <img src="https://images.tokopedia.net/img/cache/900/VqbcmM/2022/9/22/8e3906a5-397c-472b-8a9d-16017b203874.jpg" class="w-full h-full object-cover">
-                        </button>
-                        <button onclick="changeImage(this)" class="thumb-btn border border-gray-200 rounded-lg w-16 h-16 flex-shrink-0 overflow-hidden cursor-pointer hover:border-primary">
-                            <img src="https://images.tokopedia.net/img/cache/900/VqbcmM/2022/9/22/924719e5-9c23-4411-9a73-9a3c6c06a8f1.jpg" class="w-full h-full object-cover">
-                        </button>
-                    </div>
-                    
-                    <div class="mt-6 border-t border-gray-100 pt-4">
-                        <h4 class="font-bold text-gray-800 mb-3 text-sm">Ulasan Pilihan</h4>
-                        <div class="flex gap-2">
-                            <div class="w-20 h-20 bg-gray-100 rounded-lg flex items-center justify-center text-xs text-gray-500 cursor-pointer hover:bg-gray-200 border border-gray-200">
-                                Foto (150)
-                            </div>
-                            <div class="w-20 h-20 bg-gray-100 rounded-lg flex items-center justify-center text-xs text-gray-500 cursor-pointer hover:bg-gray-200 border border-gray-200">
-                                Video (50)
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                <!-- 1. DETAIL PRODUK PLACEHOLDER (BARU) -->
+                <div id="product-detail-placeholder"></div>
 
-                        <!-- Info -->
-                        <div class="w-full lg:w-[43%] flex-grow flex-1" data-aos="fade-up">
-                           <h1 class="text-xl font-bold text-gray-800 leading-snug mb-2">ISKU Tool Kit Set 82pcs Kunci Shock Termasuk Kunci Ring Pas Alat Set 8-22mm dan 1/2 inch</h1>
-                
-                <div class="flex items-center gap-3 text-sm text-gray-500 mb-4">
-                    <div class="flex items-center gap-1">
-                        <span class="text-gray-800 font-bold">Terjual 3 rb+</span>
-                    </div>
-                    <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
-                    <div class="flex items-center gap-1 px-2 py-0.5 border border-gray-200 rounded">
-                        <i class="fas fa-star text-yellow-400 text-xs"></i>
-                        <span class="text-gray-800 font-bold">4.9</span>
-                        <span class="text-xs">(1.2 rb rating)</span>
-                    </div>
-                    <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
-                    <div>Diskusi (56)</div>
-                </div>
+                <!-- 2. ULASAN PRODUK PLACEHOLDER (BARU) -->
+                <div id="review-product-placeholder"></div>
 
-                <div class="mb-6">
-                    <div class="text-3xl font-extrabold text-gray-800 mb-1">Rp499.000</div>
-                    <div class="flex items-center gap-2 text-sm">
-                        <span class="bg-red-100 text-red-600 font-bold px-1.5 py-0.5 rounded text-xs">58%</span>
-                        <span class="text-gray-400 line-through">Rp1.200.000</span>
-                    </div>
-                </div>
+                <!-- 3. BAGIAN ETALASE (DISPLAY STORE) PLACEHOLDER -->
+                <div id="display-store-placeholder"></div>
 
-                <div class="mb-6 border-b border-gray-100 pb-6">
-                    <h3 class="font-bold text-gray-700 text-sm mb-3">Pilih Varian: <span class="font-normal text-gray-500" id="variant-text">82Pcs Hijau</span></h3>
-                    <div class="flex flex-wrap gap-3">
-                        <button onclick="selectVariant(this, '82Pcs Hijau', 499000)" class="variant-btn active relative border border-primary bg-green-50 text-gray-700 px-3 py-2 rounded-lg text-sm transition hover:border-primary flex items-center gap-2 min-w-[100px]">
-                            <img src="https://images.tokopedia.net/img/cache/100-square/VqbcmM/2022/9/22/e7e8c156-324c-4734-9e32-0453c513e9a0.jpg" class="w-8 h-8 rounded object-cover">
-                            <span>82Pcs Hijau</span>
-                            <i class="fas fa-check absolute top-0 right-0 bg-primary text-white text-[8px] p-0.5 rounded-bl"></i>
-                        </button>
-                        <button onclick="selectVariant(this, '53Pcs Hitam', 350000)" class="variant-btn relative border border-gray-200 text-gray-600 px-3 py-2 rounded-lg text-sm transition hover:border-primary flex items-center gap-2 min-w-[100px]">
-                            <img src="https://images.tokopedia.net/img/cache/100-square/VqbcmM/2022/9/22/8e3906a5-397c-472b-8a9d-16017b203874.jpg" class="w-8 h-8 rounded object-cover">
-                            <span>53Pcs Hitam</span>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="border-b border-gray-100 mb-6">
-                    <div class="flex gap-8 text-sm font-bold text-primary border-b-2 border-primary w-fit pb-3 px-1">
-                        Detail
-                    </div>
-                </div>
-
-                <div class="text-sm text-gray-600 mb-6 space-y-2">
-                    <p><span class="w-32 inline-block text-gray-400">Kondisi:</span> <span class="text-gray-800">Baru</span></p>
-                    <p><span class="w-32 inline-block text-gray-400">Min. Pemesanan:</span> <span class="text-gray-800">1 Buah</span></p>
-                    <p><span class="w-32 inline-block text-gray-400">Etalase:</span> <a href="#" class="text-primary font-bold">Semua Etalase</a></p>
-                </div>
-
-                <div class="desc-content text-sm text-gray-700 leading-relaxed mb-8">
-                    <p><b>ISKU Tool Kit Set 82pcs Kunci Shock</b> merupakan set alat perkakas lengkap yang wajib dimiliki untuk kebutuhan bengkel, otomotif mobil/motor, maupun kebutuhan rumah tangga.</p>
-                    
-                    <h2>Kelengkapan Produk:</h2>
-                    <ul>
-                        <li>12pcs Kunci Pas Ring (8-22mm)</li>
-                        <li>15pcs Mata Shock 1/2" (10-32mm)</li>
-                        <li>13pcs Mata Shock 1/4" (4-14mm)</li>
-                        <li>2pcs Ratchet Wrench (1/2" & 1/4")</li>
-                        <li>2pcs Extension Bar</li>
-                        <li>1pc Flexible Extension</li>
-                        <li>Dan masih banyak lagi aksesoris lainnya.</li>
-                    </ul>
-
-                    <p><b>Keunggulan:</b><br>
-                    Material Chrome Vanadium Steel (CR-V) yang kuat, tahan karat, dan presisi. Box penyimpanan kokoh memudahkan dibawa kemana saja.</p>
-                    
-                    <a href="#" class="text-primary font-bold">Lihat Selengkapnya</a>
-                </div>
-
-                <div class="flex items-center gap-4 py-4 border-t border-b border-gray-100">
-                    <div class="relative">
-                        <img src="https://images.tokopedia.net/img/cache/215-square/shops-1/2021/6/15/11545694/11545694_0e856877-66d4-4f0e-953e-526227448866.jpg" class="w-12 h-12 rounded-full border border-gray-100">
-                        <img src="https://images.tokopedia.net/img/official_store_badge_2.png" class="absolute -bottom-1 -right-1 w-5 h-5" alt="Official">
-                    </div>
-                    <div class="flex-1">
-                        <div class="flex items-center gap-2">
-                            <h3 class="font-bold text-gray-800">ISKU Tools Official Store</h3>
-                        </div>
-                        <div class="flex items-center gap-2 text-xs mt-1">
-                            <span class="text-green-600 font-bold">• Online</span>
-                            <span class="text-gray-400">|</span>
-                            <span class="text-gray-500">Kab. Tangerang</span>
-                        </div>
-                    </div>
-                    <button class="border border-primary text-primary px-6 py-1.5 rounded-lg text-sm font-bold hover:bg-green-50">Follow</button>
-                </div>
-
-                <div class="mt-6">
-                    <h3 class="font-bold text-gray-800 text-sm mb-3">Pengiriman</h3>
-                    <div class="flex items-start gap-3 text-sm text-gray-600">
-                        <i class="fas fa-map-marker-alt text-gray-400 mt-1"></i>
-                        <div>
-                            <p class="mb-1">Dikirim dari <span class="font-bold text-gray-800">Kab. Tangerang</span></p>
-                            <p class="mb-1">Ongkir Reguler 18 rb - 22 rb</p>
-                            <p class="text-xs text-gray-400">Estimasi tiba besok - 26 Nov</p>
-                        </div>
-                    </div>
-                </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 2. BAGIAN ULASAN -->
-                <section id="section-ulasan" class="scroll-mt-36 border-t border-gray-100 pt-8">
-                    <h2 class="font-bold text-lg text-gray-800 mb-6">Ulasan Pembeli</h2>
-                    <div class="flex flex-col md:flex-row gap-8">
-                        <div class="w-full md:w-[25%] flex-shrink-0">
-                            <!-- Sticky Filter Ulasan -->
-                            <div class="bg-white border border-gray-100 rounded-lg p-4 shadow-sm sticky top-[130px] z-20">
-                                <div class="flex items-end gap-2 mb-4">
-                                    <span class="text-5xl font-extrabold text-gray-800">4.9</span>
-                                    <span class="text-gray-400 text-sm mb-1">/ 5.0</span>
-                                </div>
-                                <div class="text-xs font-bold text-gray-700 mb-3 uppercase tracking-wide">Filter</div>
-                                <div class="flex flex-col gap-2" id="review-filters-col">
-                                    <button class="text-left px-3 py-2 rounded bg-green-50 border border-primary text-primary text-xs font-bold shadow-sm" data-filter="all">Semua</button>
-                                    <button class="text-left px-3 py-2 rounded bg-white border border-gray-200 text-gray-600 text-xs hover:border-primary hover:text-primary transition" data-filter="photo">Dengan Foto</button>
-                                    <button class="text-left px-3 py-2 rounded bg-white border border-gray-200 text-gray-600 text-xs hover:border-primary hover:text-primary transition" data-filter="5">Bintang 5</button>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex-1" id="reviews-container"></div>
-                    </div>
-                </section>
-
-                <!-- 3. BAGIAN ETALASE -->
-                <section id="section-etalase" class="scroll-mt-36 border-t border-gray-100 pt-8">
-                    <div class="flex justify-between items-center mb-4">
-                        <h2 class="font-bold text-lg text-gray-800">Lainnya di toko ini</h2>
-                        <a href="#" class="text-primary font-bold text-sm">Lihat Semua</a>
-                    </div>
-                    <div class="relative group">
-                        <button id="scroll-left-etalase" class="absolute -left-3 top-1/2 -translate-y-1/2 bg-white shadow-lg rounded-full w-9 h-9 z-10 flex items-center justify-center border border-gray-100 text-gray-600 hover:text-primary opacity-0 group-hover:opacity-100 transition"><i class="fas fa-chevron-left"></i></button>
-                        <button id="scroll-right-etalase" class="absolute -right-3 top-1/2 -translate-y-1/2 bg-white shadow-lg rounded-full w-9 h-9 z-10 flex items-center justify-center border border-gray-100 text-gray-600 hover:text-primary opacity-0 group-hover:opacity-100 transition"><i class="fas fa-chevron-right"></i></button>
-                        
-                        <div id="etalase-container" class="flex gap-4 overflow-x-auto scrollbar-hide py-2 scroll-smooth">
-                            <!-- Injected via JS -->
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 4. BAGIAN REKOMENDASI -->
-                <section id="section-rekomendasi" class="scroll-mt-36 border-t border-gray-100 pt-8">
-                    <div class="flex justify-between items-center mb-4">
-                        <h2 class="font-bold text-lg text-gray-800">Rekomendasi untuk Anda</h2>
-                        <a href="#" class="text-primary font-bold text-sm">Lihat Semua</a>
-                    </div>
-                    <div id="rekomendasi-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
-                        <!-- Injected via JS -->
-                    </div>
-                </section>
+                <!-- 4. BAGIAN REKOMENDASI PLACEHOLDER -->
+                <div id="recomendation-product-placeholder"></div>
 
             </div>
 
             <!-- === [KOMPONEN WIDGET] === -->
-            <!-- WIDGET KERANJANG KANAN (STICKY CART) -->
-            <!-- Perbaikan: top-[130px] memberikan gap (60 navbar + 56 header + 14 gap) -->
-            <div class="hidden lg:block w-[27%] flex-shrink-0 relative">
-                <div class="sticky top-[130px] border border-gray-200 rounded-xl p-4 shadow-sm bg-white z-30 transition-all duration-300">
-                    <h3 class="font-bold text-gray-800 text-sm mb-4">Atur jumlah dan catatan</h3>
-                    
-                    <div class="flex items-center gap-2 mb-4 bg-gray-50 p-2 rounded text-xs text-gray-600 border border-gray-100">
-                        <img src="https://images.tokopedia.net/img/cache/100-square/VqbcmM/2022/9/22/e7e8c156-324c-4734-9e32-0453c513e9a0.jpg" class="w-8 h-8 rounded object-cover">
-                        <span id="selected-variant-label" class="font-medium">82Pcs Hijau</span>
-                    </div>
+            <!-- WIDGET KERANJANG KANAN (PLACEHOLDER BARU) -->
+            <!-- Konten akan dirender oleh productDetailCartWidget.js -->
+            <div id="product-cart-widget-placeholder"></div>
 
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="flex items-center border border-gray-300 rounded-lg h-8">
-                            <button class="w-8 h-full text-gray-500 hover:text-primary" onclick="updateQty(-1)"><i class="fas fa-minus text-xs"></i></button>
-                            <input type="text" value="1" class="w-10 h-full text-center text-sm font-bold text-gray-700 outline-none border-x border-gray-300" id="qty-input" readonly>
-                            <button class="w-8 h-full text-primary hover:text-green-700" onclick="updateQty(1)"><i class="fas fa-plus text-xs"></i></button>
-                        </div>
-                        <div class="text-xs text-gray-500">Stok: <b>975</b></div>
-                    </div>
 
-                    <div class="flex justify-between items-center mb-6">
-                        <span class="text-gray-500 text-sm">Subtotal</span>
-                        <span class="font-bold text-lg text-gray-800" id="subtotal-display">Rp499.000</span>
-                    </div>
-
-                    <div class="flex flex-col gap-2.5">
-                        <button class="w-full bg-primary text-white font-bold py-2.5 rounded-lg hover:bg-green-600 shadow-lg shadow-green-100 text-sm flex items-center justify-center gap-2 transition">
-                            <i class="fas fa-plus"></i> Keranjang
-                        </button>
-                        <button class="w-full border border-primary text-primary font-bold py-2.5 rounded-lg hover:bg-green-50 text-sm transition">Beli Langsung</button>
-                    </div>
-
-                    <div class="flex justify-between mt-4 text-xs font-bold text-gray-500 px-2 pt-3 border-t border-gray-100">
-                        <div class="cursor-pointer hover:text-primary flex items-center gap-1"><i class="fas fa-comment-dots"></i> Chat</div>
-                        <div class="cursor-pointer hover:text-primary flex items-center gap-1"><i class="fas fa-heart"></i> Wishlist</div>
-                        <div class="cursor-pointer hover:text-primary flex items-center gap-1"><i class="fas fa-share-alt"></i> Share</div>
-                    </div>
-                </div>
-            </div>
             <!-- === [AKHIR KOMPONEN WIDGET] === -->
 
         </div>
     </div>
+    <div id="footer-placeholder"></div>
+
+    <!-- DIALOG MODAL PLACEHOLDER (Baru) -->
+    <div id="dialog-placeholder"></div>
 
     <!-- Lightbox Modal -->
     <div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center backdrop-blur-sm opacity-0 transition-opacity duration-300">
@@ -354,7 +81,41 @@
 
     <!-- Script Libraries -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ once: true });</script>
+    <!-- LOAD COMPONENTS FIRST -->
+    <script src="Components/Product/header.js"></script>
+    <script src="Components/Navbar/mainNav-Top.js"></script>
+    <script src="Components/Navbar/mainNav-Center.js"></script>
+    <script src="Components/Navbar/mainNav-Bottom.js"></script>
+    <script src="Components/main-nav.js"></script>
+    <script src="Components/main-footer.js"></script>
+
+    <script src="Components/Product/header.js"></script>
+    <script src="Components/Page/breadcrumbs.js"></script>
+
+    <script src="Components/Product/detail-product.js"></script>
+    <script src="Components/Product/review-product.js"></script> 
+
+    <script src="Components/Product/display-store.js"></script> <!-- LOAD Display Store (Etalase) -->
+    <script src="Components/Product/recomendation-product.js"></script>
+
+    <script src="Components/Widget/productDetailCartWidget.js"></script>
+    <script src="Components/UI/dialog.js"></script>
+    
+    <!-- Init Components -->
+    <script>
+        if(typeof renderNavbar === 'function') renderNavbar();
+        if(typeof renderProductHeader === 'function') renderProductHeader();
+        if(typeof renderBreadcrumbs === 'function') renderBreadcrumbs();
+        if(typeof renderProductDetail === 'function') renderProductDetail();
+        if(typeof renderReviewProduct === 'function') renderReviewProduct(); // Init Review
+        if(typeof renderDisplayStore === 'function') renderDisplayStore(); // Init Display Store
+        if(typeof renderRecomendationProduct === 'function') renderRecomendationProduct();
+        if(typeof renderProductDetailCartWidget === 'function') renderProductDetailCartWidget();
+        if(typeof renderGlobalDialog === 'function') renderGlobalDialog();
+        AOS.init({ once: true });
+    </script>
+
+    <script src="script.js"></script>
     <script src="product.js"></script>
 </body>
 </html>

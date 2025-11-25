@@ -20,6 +20,12 @@ body {
 ::-webkit-scrollbar-thumb:hover {
     background: #9ca3af; 
 }
+
+#nav-links-container {
+    /* Berikan max-height yang cukup besar daripada auto untuk transisi smooth */
+    max-height: 60px; 
+}
+
 .scrollbar-hide::-webkit-scrollbar {
     display: none;
 }

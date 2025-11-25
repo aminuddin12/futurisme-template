@@ -1,3 +1,5 @@
+if (typeof renderNavbar === 'function') renderNavbar();
+if (typeof renderFooter === 'function') renderFooter();
 document.addEventListener('DOMContentLoaded', () => {
     
     // --- 1. INISIALISASI ANIMASI (AOS) ---

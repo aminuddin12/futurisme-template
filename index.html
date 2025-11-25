@@ -32,53 +32,11 @@
 </head>
 <body class="bg-gray-50 font-sans text-gray-800 overflow-x-hidden">
 
-    <header class="bg-white/95 backdrop-blur-md shadow-sm fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
-        <div class="bg-gray-100/50 text-[11px] text-gray-500 py-1 hidden md:block">
-            <div class="container mx-auto px-4 flex justify-between">
-                <div class="flex gap-4">
-                    <a href="#" class="hover:text-primary transition">Download App</a>
-                    <a href="#" class="hover:text-primary transition">Tentang Kami</a>
-                </div>
-                <div>Bantuan & Layanan Pelanggan</div>
-            </div>
-        </div>
+    <!-- 1. NAVBAR PLACEHOLDER -->
+    <!-- JS akan mengganti div ini dengan Header Asli -->
+    <div id="navbar-placeholder"></div>
 
-        <div class="container mx-auto px-4 py-3 md:py-4 flex items-center gap-4 md:gap-8">
-            <a href="#" class="text-2xl font-extrabold text-primary tracking-tighter flex items-center gap-1 group">
-                <i class="fas fa-shopping-bag group-hover:rotate-12 transition-transform"></i>
-                <span>SHOP</span>
-            </a>
-            
-            <div class="flex-1 relative group z-50">
-                <div class="relative">
-                    <input type="text" placeholder="Cari di ShopModern..." class="w-full border border-gray-200 bg-gray-50 rounded-lg py-2.5 px-4 pl-10 focus:outline-none focus:border-primary focus:ring-2 focus:ring-green-100 focus:bg-white transition-all shadow-sm">
-                    <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary transition-colors"></i>
-                </div>
-            </div>
-
-            <div class="flex items-center gap-3 md:gap-6">
-                <div class="hidden md:flex gap-2">
-                    <button class="px-4 py-1.5 rounded-md border border-gray-200 font-bold text-sm text-gray-600 hover:border-primary hover:text-primary hover:bg-green-50 transition-all">Masuk</button>
-                    <button class="px-4 py-1.5 rounded-md bg-primary font-bold text-sm text-white hover:bg-green-600 hover:shadow-lg hover:shadow-green-200 transition-all transform hover:-translate-y-0.5">Daftar</button>
-                </div>
-            </div>
-        </div>
-        
-        <div class="border-t border-gray-100 bg-white">
-            <div class="container mx-auto px-4">
-                <nav class="flex gap-6 text-sm font-medium text-gray-500 overflow-x-auto py-3 scrollbar-hide">
-                    <a href="#" class="text-primary whitespace-nowrap border-b-2 border-primary pb-1">Rekomendasi</a>
-                    <a href="#" class="hover:text-primary whitespace-nowrap transition pb-1 hover:border-b-2 hover:border-gray-200">Gadget</a>
-                    <a href="#" class="hover:text-primary whitespace-nowrap transition pb-1 hover:border-b-2 hover:border-gray-200">Fashion Pria</a>
-                    <a href="#" class="hover:text-primary whitespace-nowrap transition pb-1 hover:border-b-2 hover:border-gray-200">Fashion Wanita</a>
-                    <a href="#" class="hover:text-primary whitespace-nowrap transition pb-1 hover:border-b-2 hover:border-gray-200">Elektronik</a>
-                    <a href="#" class="hover:text-primary whitespace-nowrap transition pb-1 hover:border-b-2 hover:border-gray-200">Rumah Tangga</a>
-                </nav>
-            </div>
-        </div>
-    </header>
-
-    <div class="h-[140px] md:h-[160px]"></div>
+    <div class="h-[145px] md:h-[160px]"></div>
 
     <section class="container mx-auto px-4 mb-8" data-aos="fade-up" data-aos-duration="800">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-4 h-auto md:h-[360px]">
@@ -172,45 +130,8 @@
         </div>
     </section>
 
-    <footer class="bg-white border-t border-gray-200 pt-12 pb-8 mt-auto">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-                <div>
-                    <div class="flex items-center gap-2 mb-4">
-                        <i class="fas fa-shopping-bag text-primary text-2xl"></i>
-                        <h4 class="font-bold text-xl text-gray-800">ShopModern</h4>
-                    </div>
-                    <p class="text-sm text-gray-500 leading-relaxed mb-4">
-                        Platform belanja online modern dengan pengalaman visual terbaik, aman, dan terpercaya.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="font-bold text-gray-800 mb-4">Bantuan</h4>
-                    <ul class="space-y-2 text-sm text-gray-500">
-                        <li><a href="#" class="hover:text-primary hover:translate-x-1 inline-block transition">Cara Belanja</a></li>
-                        <li><a href="#" class="hover:text-primary hover:translate-x-1 inline-block transition">Pengiriman</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-gray-800 mb-4">Perusahaan</h4>
-                    <ul class="space-y-2 text-sm text-gray-500">
-                        <li><a href="#" class="hover:text-primary hover:translate-x-1 inline-block transition">Tentang Kami</a></li>
-                        <li><a href="#" class="hover:text-primary hover:translate-x-1 inline-block transition">Karir</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-gray-800 mb-4">Download App</h4>
-                    <div class="flex flex-col gap-2">
-                        <img src="https://dummyimage.com/140x45/000/fff&text=GooglePlay" class="rounded cursor-pointer hover:opacity-80 transition" alt="Google Play">
-                        <img src="https://dummyimage.com/140x45/000/fff&text=AppStore" class="rounded cursor-pointer hover:opacity-80 transition" alt="App Store">
-                    </div>
-                </div>
-            </div>
-            <div class="border-t border-gray-100 pt-6 text-center text-gray-400 text-sm">
-                &copy; 2025 ShopModern Indonesia.
-            </div>
-        </div>
-    </footer>
+    <!-- 3. FOOTER PLACEHOLDER -->
+    <div id="footer-placeholder"></div>
 
     <div class="fixed bottom-8 right-8 z-[100] group" id="floating-cart-wrapper">
         
@@ -241,6 +162,11 @@
     </div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- LOAD COMPONENTS FIRST -->
+    <script src="Components/main-nav.js"></script>
+    <script src="Components/main-footer.js"></script>
+
     <script src="script.js"></script>
 </body>
 </html>
